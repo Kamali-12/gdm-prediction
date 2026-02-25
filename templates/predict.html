@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction - GDM Risk Assessment{% endblock %}
+
+{% block content %}
+<div class="container medical-pattern">
+    <h1 style="text-align: center; color: #667eea; margin-bottom: 2rem;">🔍 GDM Risk Assessment</h1>
+    
+    <div class="card">
+        <h2 style="margin-bottom: 1.5rem;">Enter Your Health Parameters</h2>
+        <p style="color: #666; margin-bottom: 2rem;">Please provide accurate information for the most reliable prediction. All fields are required.</p>
+        
+        <form method="POST" action="{{ url_for('predict_gdm_api') }}">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                
+                <div class="form-group">
+                    <label>🩸 OGTT Value (mg/dL)</label>
+                    <input type="number" step="0.1" name="ogtt" required placeholder="e.g., 140.0">
+                    <small style="color: #666;">Oral Glucose Tolerance Test result</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>⚖️ BMI (Body Mass Index)</label>
+                    <input type="number" step="0.1" name="bmi" required placeholder="e.g., 28.5">
+                    <small style="color: #666;">Weight (kg) / Height (m)²</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>💓 Systolic BP (mmHg)</label>
+                    <input type="number" step="0.1" name="sys_bp" required placeholder="e.g., 130.0">
+                    <small style="color: #666;">Upper blood pressure reading</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>💗 Diastolic BP (mmHg)</label>
+                    <input type="number" name="dia_bp" required placeholder="e.g., 85">
+                    <small style="color: #666;">Lower blood pressure reading</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>👨‍👩‍👧‍👦 Family History of Diabetes</label>
+                    <select name="family_history" required>
+                        <option value="">Select...</option>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                    <small style="color: #666;">Parents, siblings, or grandparents</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>🔄 PCOS (Polycystic Ovary Syndrome)</label>
+                    <select name="pcos" required>
+                        <option value="">Select...</option>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                    <small style="color: #666;">Diagnosed PCOS condition</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>⚠️ Prediabetes History</label>
+                    <select name="prediabetes" required>
+                        <option value="">Select...</option>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                    <small style="color: #666;">Previous prediabetes diagnosis</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>🩸 Hemoglobin Level (g/dL)</label>
+                    <input type="number" step="0.1" name="haemoglobin" required placeholder="e.g., 12.5">
+                    <small style="color: #666;">Blood hemoglobin concentration</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>🪑 Sedentary Lifestyle</label>
+                    <select name="sedentary_lifestyle" required>
+                        <option value="">Select...</option>
+                        <option value="0">No - Active lifestyle</option>
+                        <option value="1">Yes - Mostly sitting/inactive</option>
+                    </select>
+                    <small style="color: #666;">Less than 30 min exercise/day</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>🎂 Age (years)</label>
+                    <input type="number" name="age" required placeholder="e.g., 32" min="18" max="50">
+                    <small style="color: #666;">Current age</small>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <button type="submit" class="btn" style="font-size: 1.1rem; padding: 15px 30px;">
+                    🔮 Predict GDM Risk
+                </button>
+            </div>
+        </form>
+    </div>
+    
+    <div class="card" style="background: #f8f9fa;">
+        <h3>📋 Normal Reference Ranges</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; font-size: 0.9rem;">
+            <div><strong>OGTT:</strong> <140 mg/dL (normal)</div>
+            <div><strong>BMI:</strong> 18.5-24.9 (normal)</div>
+            <div><strong>Systolic BP:</strong> <120 mmHg</div>
+            <div><strong>Diastolic BP:</strong> <80 mmHg</div>
+            <div><strong>Hemoglobin:</strong> 12-15.5 g/dL</div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - GDM Prediction System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 style="text-align: center; color: #667eea; margin-bottom: 2rem;">📞 Contact & Support</h1>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 2rem;">
+        
+        <div class="card">
+            <h2>📧 Get in Touch</h2>
+            <form style="margin-top: 1rem;">
+                <div class="form-group">
+                    <label>👤 Full Name</label>
+                    <input type="text" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label>📧 Email Address</label>
+                    <input type="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label>📱 Phone Number (Optional)</label>
+                    <input type="tel" name="phone" placeholder="+1 (555) 123-4567">
+                </div>
+                
+                <div class="form-group">
+                    <label>📋 Subject</label>
+                    <select name="subject" required>
+                        <option value="">Select a topic...</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="technical">Technical Support</option>
+                        <option value="medical">Medical Questions</option>
+                        <option value="research">Research Collaboration</option>
+                        <option value="feedback">Feedback & Suggestions</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>💬 Message</label>
+                    <textarea name="message" rows="5" required placeholder="Please describe your inquiry or feedback..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">📤 Send Message</button>
+            </form>
+            
+            <div style="background: #e3f2fd; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                <p><strong>📞 Response Time:</strong> We typically respond within 24-48 hours during business days.</p>
+            </div>
+        </div>
+        
+        <div>
+            <div class="card">
+                <h2>🏥 Research Institution</h2>
+                <div style="line-height: 1.8;">
+                    <p><strong>🏛️ Institution:</strong> Advanced Healthcare AI Research Lab</p>
+                    <p><strong>📍 Address:</strong> 123 Medical Research Drive<br>Healthcare Innovation Center<br>Medical City, MC 12345</p>
+                    <p><strong>📧 Email:</strong> gdm.research@healthcareai.org</p>
+                    <p><strong>📞 Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>🌐 Website:</strong> www.healthcareai.org/gdm</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>👥 Our Team</h2>
+                <div style="display: grid; gap: 1rem;">
+                    <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                        <h4>Dr. Sarah Johnson, MD</h4>
+                        <p><strong>Lead Researcher</strong><br>Maternal-Fetal Medicine Specialist</p>
+                    </div>
+                    
+                    <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                        <h4>Dr. Michael Chen, PhD</h4>
+                        <p><strong>AI/ML Engineer</strong><br>Machine Learning & Data Science</p>
+                    </div>
+                    
+                    <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                        <h4>Dr. Emily Rodriguez, ND</h4>
+                        <p><strong>Naturopathic Consultant</strong><br>Integrative Medicine Specialist</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>🔗 Connect With Us</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; text-align: center;">
+                    
+                    <a href="#" style="background: #1877f2; color: white; padding: 1rem; border-radius: 8px; text-decoration: none; display: block;">
+                        📘 Facebook
+                    </a>
+                    
+                    <a href="#" style="background: #1da1f2; color: white; padding: 1rem; border-radius: 8px; text-decoration: none; display: block;">
+                        🐦 Twitter
+                    </a>
+                    
+                    <a href="#" style="background: #0077b5; color: white; padding: 1rem; border-radius: 8px; text-decoration: none; display: block;">
+                        💼 LinkedIn
+                    </a>
+                    
+                    <a href="#" style="background: #25d366; color: white; padding: 1rem; border-radius: 8px; text-decoration: none; display: block;">
+                        💬 WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+        <h2>🔬 Research & Publications</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+            <div>
+                <h3>📊 Current Research</h3>
+                <ul>
+                    <li>AI-based early GDM detection</li>
+                    <li>Natural therapy effectiveness studies</li>
+                    <li>Personalized treatment protocols</li>
+                    <li>Long-term outcome tracking</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>📚 Recent Publications</h3>
+                <ul>
+                    <li>"Machine Learning in GDM Prediction" (2024)</li>
+                    <li>"Naturopathic Approaches to GDM" (2023)</li>
+                    <li>"Early Detection Strategies" (2023)</li>
+                    <li>"Integrated Care Models" (2022)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card">
+        <h2>❓ Frequently Asked Questions</h2>
+        
+        <div style="display: grid; gap: 1rem;">
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>Q: Is this prediction tool medically approved?</h4>
+                <p>A: This is a research tool for educational purposes. Always consult healthcare professionals for medical decisions.</p>
+            </div>
+            
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>Q: How accurate is the ML model?</h4>
+                <p>A: Our model achieves 97.02% accuracy on test data, but individual results may vary. It's a screening tool, not a diagnostic device.</p>
+            </div>
+            
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>Q: Can I use the natural remedies during pregnancy?</h4>
+                <p>A: Always consult your healthcare provider before starting any herbal supplements or making significant dietary changes during pregnancy.</p>
+            </div>
+            
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>Q: Is my health data secure?</h4>
+                <p>A: We don't store personal health information. All predictions are processed locally and not saved to our servers.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card" style="background: #d1ecf1; border-left: 5px solid #17a2b8;">
+        <h3 style="color: #0c5460;">💡 Research Participation</h3>
+        <p style="color: #0c5460;">Interested in contributing to GDM research? We're always looking for participants in our studies. Contact us to learn about current research opportunities and how you can help advance maternal healthcare.</p>
+        <div style="text-align: center; margin-top: 1rem;">
+            <a href="#" class="btn" style="background: #17a2b8;">🔬 Join Our Research</a>
+        </div>
+    </div>
+</div>
+
+<script>
+document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for your message! We will get back to you within 24-48 hours.');
+    this.reset();
+});
+</script>
+{% endblock %}

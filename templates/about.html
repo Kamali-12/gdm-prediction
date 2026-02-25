@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}About - GDM Prediction System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 style="text-align: center; color: #667eea; margin-bottom: 2rem;">About Gestational Diabetes Mellitus (GDM)</h1>
+    
+    <div class="card">
+        <h2>🤰 What is GDM?</h2>
+        <p>Gestational Diabetes Mellitus (GDM) is a type of diabetes that develops during pregnancy. It occurs when your body cannot produce enough insulin to meet the extra needs during pregnancy, leading to high blood glucose levels.</p>
+        
+        <h3>Key Statistics:</h3>
+        <ul>
+            <li>Affects 2-10% of pregnancies annually</li>
+            <li>Usually develops in the second or third trimester</li>
+            <li>Can lead to complications if untreated</li>
+            <li>Often resolves after delivery</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>⚠️ Risk Factors</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+            <div>
+                <h4>Medical Factors:</h4>
+                <ul>
+                    <li>High BMI (>25)</li>
+                    <li>PCOS (Polycystic Ovary Syndrome)</li>
+                    <li>Prediabetes history</li>
+                    <li>High blood pressure</li>
+                    <li>Low hemoglobin levels</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Lifestyle Factors:</h4>
+                <ul>
+                    <li>Sedentary lifestyle</li>
+                    <li>Poor diet habits</li>
+                    <li>Age >25 years</li>
+                    <li>Family history of diabetes</li>
+                    <li>Previous GDM history</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🤖 Why ML-Based Prediction Helps</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+            <div style="text-align: center; padding: 1rem;">
+                <h3 style="color: #667eea;">Early Detection</h3>
+                <p>Identifies risk before symptoms appear, enabling preventive measures</p>
+            </div>
+            <div style="text-align: center; padding: 1rem;">
+                <h3 style="color: #667eea;">High Accuracy</h3>
+                <p>97.02% accuracy using advanced Gradient Boosting algorithm</p>
+            </div>
+            <div style="text-align: center; padding: 1rem;">
+                <h3 style="color: #667eea;">Personalized Risk</h3>
+                <p>Individual risk assessment based on 10 key health parameters</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🌿 Role of Naturo-Therapy</h2>
+        <p>Our system combines AI prediction with evidence-based natural therapies:</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>🥗 Nutritional Therapy</h4>
+                <p>Low glycemic index foods, balanced meal plans</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>🌱 Herbal Support</h4>
+                <p>Fenugreek, cinnamon, bitter melon, chromium</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>🧘 Lifestyle Modification</h4>
+                <p>Exercise plans, stress management, sleep optimization</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                <h4>💧 Hydration & Detox</h4>
+                <p>Proper hydration, natural detox methods</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+        <h2>🔄 System Flowchart</h2>
+        <div style="text-align: center; padding: 1rem;">
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+                <div style="background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 8px; width: 200px;">Input Health Parameters</div>
+                <div>↓</div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 8px; width: 200px;">ML Model Processing</div>
+                <div>↓</div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 8px; width: 200px;">Risk Assessment</div>
+                <div>↓</div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 8px; width: 200px;">Personalized Recommendations</div>
+                <div>↓</div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 8px; width: 200px;">Naturo-Therapy Plan</div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 2rem 0;">
+        <a href="{{ url_for('predict_page') }}" class="btn">Start Your GDM Assessment</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Home - GDM Prediction System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div style="text-align: center; padding: 4rem 2rem; background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23667eea;stop-opacity:0.1" /><stop offset="100%" style="stop-color:%23764ba2;stop-opacity:0.1" /></linearGradient></defs><rect width="1200" height="600" fill="url(%23bg)"/><g opacity="0.1"><circle cx="200" cy="150" r="3" fill="%23fff"/><circle cx="400" cy="100" r="2" fill="%23fff"/><circle cx="600" cy="200" r="4" fill="%23fff"/><circle cx="800" cy="120" r="2" fill="%23fff"/><circle cx="1000" cy="180" r="3" fill="%23fff"/><path d="M100,300 Q200,250 300,300 T500,300" stroke="%23fff" stroke-width="1" fill="none"/><path d="M700,400 Q800,350 900,400 T1100,400" stroke="%23fff" stroke-width="1" fill="none"/></g></svg>
+        <h1 style="font-size: 3rem; margin-bottom: 1rem; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">🩺 GDM Prediction System</h1>
+        <p style="font-size: 1.2rem; color: rgba(255,255,255,0.9); margin-bottom: 2rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.3);">AI-Powered Gestational Diabetes Mellitus Risk Assessment with Natural Therapy Recommendations</p>
+        <a href="{{ url_for('predict_page') }}" class="btn" style="font-size: 1.1rem; padding: 15px 30px; background: rgba(255,255,255,0.2); border: 2px solid white; backdrop-filter: blur(10px);">🔍 Predict GDM Now</a>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0;">
+        <div class="card" style="text-align: center;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">🤖 ML Prediction</h3>
+            <p>Advanced machine learning model with 97.02% accuracy for early GDM detection using 10 key health parameters.</p>
+        </div>
+        
+        <div class="card" style="text-align: center;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">🌿 Naturo-Therapy</h3>
+            <p>Personalized natural treatment plans including herbal remedies, diet modifications, and lifestyle changes.</p>
+        </div>
+        
+        <div class="card" style="text-align: center;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">📊 Risk Assessment</h3>
+            <p>Comprehensive risk analysis with detailed recommendations based on your individual health profile.</p>
+        </div>
+        
+        <div class="card" style="text-align: center;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">🥗 Diet & Lifestyle</h3>
+            <p>Evidence-based nutritional guidance and exercise plans tailored for gestational diabetes management.</p>
+        </div>
+    </div>
+
+    <div class="card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; text-align: center;">
+        <h2 style="margin-bottom: 1rem;">Why Choose Our GDM Prediction System?</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+            <div>
+                <h4>✅ 97.02% Accuracy</h4>
+                <p>State-of-the-art ML model</p>
+            </div>
+            <div>
+                <h4>⚡ Instant Results</h4>
+                <p>Get predictions in seconds</p>
+            </div>
+            <div>
+                <h4>🌱 Natural Solutions</h4>
+                <p>Holistic therapy approach</p>
+            </div>
+            <div>
+                <h4>👩‍⚕️ Expert Backed</h4>
+                <p>Research-based recommendations</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
